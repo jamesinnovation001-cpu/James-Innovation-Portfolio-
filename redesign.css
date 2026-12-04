@@ -400,3 +400,62 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
   body.ji-home .hero-title-row h1{font-size:clamp(25px,8vw,32px)!important}
   body.ji-home .portrait-orbit{width:56px!important;height:56px!important;min-width:56px!important}
 }
+
+/* FINAL MOBILE VIEWPORT FIX — override legacy global header/layout rules */
+@media screen and (max-width:760px){
+  html,body.ji-home{width:100%!important;max-width:100%!important;min-width:0!important;margin:0!important;padding:0!important;overflow-x:hidden!important}
+  body.ji-home{position:relative!important}
+  body.ji-home .ambient-network{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;pointer-events:none!important}
+  body.ji-home .ji-header{
+    display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto!important;
+    width:100%!important;max-width:100%!important;min-width:0!important;min-height:0!important;
+    margin:0!important;padding:9px 14px 10px!important;gap:8px 10px!important;
+    flex-direction:unset!important;flex-wrap:unset!important;align-items:center!important;justify-content:stretch!important;
+    overflow:hidden!important;box-sizing:border-box!important
+  }
+  body.ji-home .ji-brand{grid-column:1;grid-row:1;justify-self:start;min-width:0!important;font-size:11px!important;gap:8px!important}
+  body.ji-home .ji-brand-mark{width:30px!important;height:30px!important;min-width:30px!important}
+  body.ji-home .ji-header .header-social{grid-column:2;grid-row:1;display:flex!important;justify-content:flex-end!important;align-items:center!important;gap:7px!important;margin:0!important}
+  body.ji-home .ji-header .header-social a{width:27px!important;height:27px!important;min-width:27px!important}
+  body.ji-home .ji-header .header-social svg{width:13px!important;height:13px!important}
+  body.ji-home .ji-header nav{
+    grid-column:1/-1!important;grid-row:2!important;order:initial!important;display:flex!important;flex-direction:row!important;
+    flex-wrap:nowrap!important;justify-content:space-between!important;align-items:center!important;gap:0!important;
+    width:100%!important;min-width:0!important;margin:0!important;padding:4px 0 2px!important;
+    overflow-x:auto!important;white-space:nowrap!important;scrollbar-width:none!important
+  }
+  body.ji-home .ji-header nav::-webkit-scrollbar{display:none!important}
+  body.ji-home .ji-header nav a{flex:0 0 auto!important;font-size:8px!important;letter-spacing:.035em!important;padding:2px 0!important}
+  body.ji-home .ji-main{display:block!important;width:100%!important;max-width:none!important;min-width:0!important;margin:0!important;padding:0 15px!important;box-sizing:border-box!important}
+  body.ji-home .ji-hero{display:flex!important;flex-direction:column!important;width:100%!important;max-width:none!important;min-width:0!important;min-height:0!important;height:auto!important;margin:0!important;padding:26px 0 22px!important;box-sizing:border-box!important}
+  body.ji-home .hero-topline{width:100%!important;min-width:0!important;display:flex!important;justify-content:space-between!important;align-items:center!important;gap:8px!important;margin:0!important;font-size:7px!important;line-height:1.4!important;letter-spacing:.07em!important}
+  body.ji-home .hero-topline span{min-width:0!important}
+  body.ji-home .hero-topline span:first-child{max-width:46%!important}
+  body.ji-home .hero-topline span:last-child{max-width:50%!important;text-align:right!important}
+  body.ji-home .hero-title-row{
+    display:grid!important;width:100%!important;min-width:0!important;
+    grid-template-columns:minmax(0,1fr) 62px minmax(0,1fr)!important;
+    align-items:center!important;justify-items:stretch!important;gap:6px!important;
+    margin:30px 0 25px!important;padding:0!important
+  }
+  body.ji-home .hero-title-row h1{min-width:0!important;margin:0!important;font-size:clamp(27px,8vw,36px)!important;line-height:.95!important;letter-spacing:-.09em!important;white-space:nowrap!important}
+  body.ji-home .hero-title-row h1:first-child{text-align:left!important}
+  body.ji-home .hero-title-row h1:last-child{text-align:left!important}
+  body.ji-home .portrait-orbit{display:grid!important;position:relative!important;width:62px!important;height:62px!important;min-width:62px!important;max-width:62px!important;margin:0 auto!important;aspect-ratio:1!important}
+  body.ji-home .portrait-orbit img{display:block!important;width:76%!important;height:76%!important;max-width:none!important;object-fit:cover!important}
+  body.ji-home .hero-bottom{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important;width:100%!important;min-width:0!important;margin:0 0 24px!important;align-items:start!important}
+  body.ji-home .hero-intro{margin:0!important;font-size:clamp(18px,5.2vw,22px)!important;line-height:1.23!important;letter-spacing:-.04em!important}
+  body.ji-home .hero-description{width:100%!important;min-width:0!important}
+  body.ji-home .hero-description p{max-width:none!important;margin:0 0 14px!important;font-size:12px!important;line-height:1.65!important}
+  body.ji-home .hero-description .pill-link{display:inline-flex!important;align-items:center!important;justify-content:space-between!important;min-height:42px!important;max-width:100%!important;padding:0 16px!important;font-size:8px!important}
+  body.ji-home .hero-scroll{display:grid!important;grid-template-columns:auto minmax(24px,1fr) auto!important;align-items:center!important;gap:8px!important;width:100%!important;min-width:0!important;margin:0!important;padding:12px 0 0!important;font-size:7px!important;line-height:1.3!important;letter-spacing:.08em!important}
+  body.ji-home .hero-scroll .scroll-line{display:block!important;width:100%!important;min-width:0!important}
+}
+@media screen and (max-width:360px){
+  body.ji-home .ji-header{padding-left:10px!important;padding-right:10px!important}
+  body.ji-home .ji-header nav a{font-size:7px!important}
+  body.ji-home .ji-main{padding-left:12px!important;padding-right:12px!important}
+  body.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr)!important;gap:4px!important}
+  body.ji-home .hero-title-row h1{font-size:clamp(24px,7.8vw,29px)!important}
+  body.ji-home .portrait-orbit{width:54px!important;height:54px!important;min-width:54px!important;max-width:54px!important}
+}
