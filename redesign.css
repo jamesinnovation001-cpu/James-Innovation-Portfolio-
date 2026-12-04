@@ -265,3 +265,8 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
  .ji-home .about-intro-layout .about-copy{width:100%;margin:0}
  .ji-home .about-detail-grid{margin-top:48px}
 }
+
+
+/* Services section title in the requested navy blue */
+.ji-home .ji-services h2,
+.ji-home .ji-services h2 span{color:#123f70}
