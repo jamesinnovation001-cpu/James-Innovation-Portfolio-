@@ -252,3 +252,16 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
 @media(max-width:760px){
  .ji-home .about-detail-grid{margin-top:48px}
 }
+
+
+/* Align the portrait and complete About introduction in one shared section */
+.ji-home .about-intro-layout{display:grid;grid-template-columns:minmax(280px,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(38px,7vw,100px);width:100%;margin-top:clamp(34px,5vw,68px);position:relative;z-index:2}
+.ji-home .about-intro-layout .about-portrait-scene{position:relative;left:auto;top:auto;width:min(100%,390px);margin:0 auto;aspect-ratio:.9}
+.ji-home .about-intro-layout .about-copy{width:100%;max-width:570px;margin:0;align-self:center}
+.ji-home .about-detail-grid{margin-top:clamp(58px,8vw,100px)}
+@media(max-width:760px){
+ .ji-home .about-intro-layout{grid-template-columns:1fr;gap:32px;margin-top:30px}
+ .ji-home .about-intro-layout .about-portrait-scene{width:min(78%,310px);margin:0 auto;aspect-ratio:.9}
+ .ji-home .about-intro-layout .about-copy{width:100%;margin:0}
+ .ji-home .about-detail-grid{margin-top:48px}
+}
