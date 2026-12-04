@@ -1,7 +1,7 @@
 
 /* Full-page multi-page James Innovation system */
 :root{--ji-navy:#06152b;--ji-electric:#087bff;--ji-sky:#55baff;--ji-white:#f4f8ff}
-body.ji-inner-page{margin:0;min-height:100vh;background:#050914;color:var(--ji-white);font-family:Manrope,system-ui,sans-serif;overflow-x:hidden}
+body.ji-inner-page{margin:0;min-height:100vh;background:#050914;color:var(--ji-white);font-family:Manrope,system-ui,sans-serif;overflow-x:clip}
 .ji-inner-page .ambient-network{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.38;mix-blend-mode:screen}
 .ji-inner-page .ji-header,.ji-inner-page main,.ji-inner-page footer{position:relative;z-index:1}
 .ji-inner-page .ji-header{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:14px clamp(18px,5vw,72px);background:#050914e8;border-bottom:1px solid #ffffff18;backdrop-filter:blur(16px)}
@@ -278,88 +278,71 @@ body.ji-inner-page main{position:relative;z-index:1}
   body.ji-inner-page .ji-header nav::-webkit-scrollbar{display:none!important}
 }
 
-/* Projects page — restore layered, overlapping project showcase */
-.ji-inner-page .project-showcase{
+
+/* Unified desktop + mobile project stack: preserve the same sticky overlap behaviour */
+body.ji-inner-page .project-showcase{
   display:block!important;
-  position:relative;
+  position:relative!important;
+  width:100%;
   padding:0 0 8vh;
+  overflow:visible!important;
   isolation:isolate;
 }
-.ji-inner-page .project-showcase .project-card{
+body.ji-inner-page .project-showcase>.project-card{
+  display:block;
   position:sticky;
   top:104px;
   margin:0 0 15vh;
   padding:clamp(18px,2.5vw,28px);
+  overflow:hidden;
   border-radius:22px;
-  background:linear-gradient(145deg,rgba(15,24,42,.98),rgba(6,12,25,.98));
-  box-shadow:0 24px 70px rgba(0,0,0,.48);
-  transform-origin:center top;
-  transition:border-color .3s,transform .3s;
+  background:linear-gradient(145deg,rgba(16,42,72,.98),rgba(7,20,39,.99));
+  box-shadow:0 20px 55px rgba(0,0,0,.42),0 0 0 1px rgba(85,186,255,.18);
+  transform:none;
+  will-change:auto;
 }
-.ji-inner-page .project-showcase .project-card:nth-child(1){z-index:1;top:104px}
-.ji-inner-page .project-showcase .project-card:nth-child(2){z-index:2;top:124px}
-.ji-inner-page .project-showcase .project-card:nth-child(3){z-index:3;top:144px;margin-bottom:0}
-.ji-inner-page .project-showcase .project-visual{height:clamp(210px,32vw,370px)}
+body.ji-inner-page .project-showcase>.project-card:nth-child(1){z-index:1;top:104px}
+body.ji-inner-page .project-showcase>.project-card:nth-child(2){z-index:2;top:124px}
+body.ji-inner-page .project-showcase>.project-card:nth-child(3){z-index:3;top:144px;margin-bottom:0}
+body.ji-inner-page .project-showcase .project-visual{height:clamp(210px,32vw,370px)}
 @media(max-width:760px){
-  .ji-inner-page .project-showcase{padding-bottom:5vh}
-  .ji-inner-page .project-showcase .project-card{
-    top:106px;
-    margin-bottom:12vh;
-    padding:14px!important;
-    border-radius:16px;
-  }
-  .ji-inner-page .project-showcase .project-card:nth-child(1){top:106px}
-  .ji-inner-page .project-showcase .project-card:nth-child(2){top:121px}
-  .ji-inner-page .project-showcase .project-card:nth-child(3){top:136px;margin-bottom:0}
-  .ji-inner-page .project-showcase .project-visual{height:180px;min-height:0}
-  .ji-inner-page .project-showcase .project-visual.pc-farms-banner{height:auto;aspect-ratio:16/9}
-}
-@media(prefers-reduced-motion:reduce){
-  .ji-inner-page .project-showcase .project-card{position:relative;top:auto!important;margin-bottom:16px}
-}
-
-/* Mobile project stack — enforce sticky overlap and allow scroll layering */
-@media screen and (max-width:760px){
+  body.ji-inner-page,
   body.ji-inner-page main,
   body.ji-inner-page .page-wrap,
-  body.ji-inner-page .section-block{
-    overflow:visible!important;
-    transform:none!important;
-    contain:none!important;
-  }
+  body.ji-inner-page .section-block{overflow-x:clip!important;overflow-y:visible!important}
   body.ji-inner-page .project-showcase{
     display:block!important;
     position:relative!important;
     width:100%!important;
+    margin:18px 0 0!important;
+    padding:0 0 8vh!important;
     overflow:visible!important;
     isolation:isolate!important;
-    padding:0 0 28vh!important;
-    margin:18px 0 0!important;
   }
   body.ji-inner-page .project-showcase>.project-card{
-    display:block!important;
     position:-webkit-sticky!important;
     position:sticky!important;
-    align-self:start!important;
+    top:100px!important;
     width:100%!important;
     box-sizing:border-box!important;
-    overflow:hidden!important;
-    margin:0 0 52vh!important;
-    top:104px!important;
-    min-height:0!important;
+    margin:0 0 18vh!important;
+    padding:16px!important;
+    border-radius:18px!important;
     transform:none!important;
-    will-change:transform;
-    box-shadow:0 18px 48px rgba(0,0,0,.62),0 0 0 1px rgba(85,186,255,.22)!important;
+    box-shadow:0 18px 48px rgba(0,0,0,.62),0 0 0 1px rgba(85,186,255,.24)!important;
   }
-  body.ji-inner-page .project-showcase>.project-card:nth-child(1){z-index:1!important;top:104px!important}
+  body.ji-inner-page .project-showcase>.project-card:nth-child(1){z-index:1!important;top:100px!important}
   body.ji-inner-page .project-showcase>.project-card:nth-child(2){z-index:2!important;top:116px!important}
-  body.ji-inner-page .project-showcase>.project-card:nth-child(3){z-index:3!important;top:128px!important;margin-bottom:0!important}
-  body.ji-inner-page .project-showcase .project-visual{height:170px!important;min-height:0!important}
+  body.ji-inner-page .project-showcase>.project-card:nth-child(3){z-index:3!important;top:132px!important;margin-bottom:0!important}
+  body.ji-inner-page .project-showcase .project-visual{height:180px!important;min-height:0!important}
   body.ji-inner-page .project-showcase .project-visual.pc-farms-banner{height:auto!important;aspect-ratio:16/9!important}
+  body.ji-inner-page .project-showcase .project-visual.pc-farms-banner img{width:100%!important;height:100%!important;object-fit:contain!important}
+  body.ji-inner-page .project-showcase .project-card .btn{max-width:100%;white-space:normal}
 }
-@media screen and (max-width:390px){
-  body.ji-inner-page .project-showcase>.project-card{padding:12px!important;margin-bottom:58vh!important}
-  body.ji-inner-page .project-showcase>.project-card:nth-child(1){top:98px!important}
-  body.ji-inner-page .project-showcase>.project-card:nth-child(2){top:110px!important}
+@media(max-width:390px){
+  body.ji-inner-page .project-showcase>.project-card{padding:13px!important;margin-bottom:20vh!important}
+  body.ji-inner-page .project-showcase>.project-card:nth-child(1){top:94px!important}
+  body.ji-inner-page .project-showcase>.project-card:nth-child(2){top:108px!important}
   body.ji-inner-page .project-showcase>.project-card:nth-child(3){top:122px!important}
 }
+/* Sticky positioning is layout, not motion: keep it available for reduced-motion users too. */
