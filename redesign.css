@@ -295,8 +295,12 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
 
 /* Transparent animated network layer across the full portfolio */
 .ji-home{position:relative;isolation:isolate;background:#07080c}
-.ji-home .ambient-network{position:fixed;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none;opacity:.48;mix-blend-mode:screen}
+.ji-home .ambient-network{position:fixed;inset:0;z-index:0;width:100%;height:100%;pointer-events:none;opacity:.48;mix-blend-mode:screen}
 .ji-home .ji-header,.ji-home main,.ji-home .ji-footer{position:relative;z-index:1}
 .ji-home main section{background-color:transparent}
 @media(max-width:760px){.ji-home .ambient-network{opacity:.34}}
 @media(prefers-reduced-motion:reduce){.ji-home .ambient-network{opacity:.25}}
+
+/* Keep all page content above the transparent animated canvas */
+.ji-home .ambient-network{z-index:0}
+.ji-home .ji-header,.ji-home main,.ji-home .ji-footer{position:relative;z-index:1}
