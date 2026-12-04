@@ -1,0 +1,44 @@
+
+:root{--ji-navy:#06152b;--ji-electric:#087bff;--ji-sky:#55baff;--ji-white:#f4f8ff}
+.ji-inner-page{min-height:100vh;background:radial-gradient(ellipse at 80% 0%,#0b376455,transparent 38%),#050914!important;color:#f4f8ff!important;font-family:Manrope,system-ui,sans-serif!important}
+.ji-inner-page .ji-header{margin:0;background:rgba(5,9,20,.88)!important}
+.ji-inner-page .ji-header nav a{color:#d7e9ff!important}
+.ji-inner-page .ji-header nav a:hover,.ji-inner-page .ji-header nav a[aria-current=page]{color:#55baff!important}
+.ji-inner-page .ji-brand-mark{border-color:#087bff;box-shadow:0 0 20px #087bff44}
+.ji-inner-page .wrap{max-width:1120px;width:min(92%,1120px);margin:0 auto;padding:75px 0 95px;color:#f4f8ff}
+.ji-inner-page .wrap>h1{font-size:clamp(42px,7vw,82px);line-height:.98;letter-spacing:-.065em;color:#fff;margin:12px 0 24px}
+.ji-inner-page .wrap h1 em,.ji-inner-page .wrap h2 em{font-style:normal;color:#55baff}
+.ji-inner-page .wrap .eyebrow,.ji-inner-page .wrap>.eyebrow{color:#55baff!important;font:10px 'DM Mono',monospace;letter-spacing:.18em}
+.ji-inner-page .wrap .lead{max-width:760px;color:#bdc9dc;font-size:16px;line-height:1.85}
+.ji-inner-page .wrap section{margin-top:48px}
+.ji-inner-page .wrap h2{color:#fff;letter-spacing:-.035em}
+.ji-inner-page .wrap p{line-height:1.8}
+.ji-inner-page .wrap .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ji-inner-page .wrap .grid article,.ji-inner-page .feature-panel,.ji-inner-page .reviewbox,.ji-inner-page .split>div{background:linear-gradient(145deg,#102744,#08152a)!important;border:1px solid #087bff44!important;border-radius:20px;padding:clamp(20px,3vw,32px);color:#eaf6ff;box-shadow:0 20px 55px #0004}
+.ji-inner-page .wrap .grid article p,.ji-inner-page .wrap .split p,.ji-inner-page .wrap .reviewbox p{color:#bdc9dc}
+.ji-inner-page .wrap .tag{color:#9bdcff}
+.ji-inner-page .wrap .btn,.ji-inner-page .wrap button.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:30px;background:linear-gradient(100deg,#075db8,#087bff,#55baff)!important;color:#fff!important;padding:13px 22px;font-weight:800;text-decoration:none;cursor:pointer}
+.ji-inner-page .wrap a{color:#9bdcff}
+.ji-inner-page .wrap label{display:block;color:#eaf6ff;font-size:13px;font-weight:700;margin:17px 0}
+.ji-inner-page .wrap input,.ji-inner-page .wrap select,.ji-inner-page .wrap textarea{display:block;width:100%;margin-top:8px;padding:13px 14px;border-radius:10px;border:1px solid #31577e;background:#07152b;color:#fff;font:inherit}
+.ji-inner-page .wrap textarea{min-height:145px;resize:vertical}
+.ji-inner-page .wrap .fine{color:#9fb7d2}
+.ji-inner-page .wrap .split{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.ji-inner-page .wrap .about-tech-background{background:#06152c!important;border-color:#248bff66!important}
+.ji-inner-page footer{position:relative;background:#030916!important;color:#bdc9dc!important;border-top:1px solid #087bff44!important}
+.ji-inner-page footer a{color:#9bdcff}
+.ji-inner-page .trusted-face{border-color:#9bdcff}
+.ji-inner-page .wrap .client-reviews-section{padding:28px;border:1px solid #087bff44;border-radius:20px;background:#081a35}
+.ji-inner-page .review-ticker-item{background:#102744;border:1px solid #087bff44;border-radius:14px;color:#f4f8ff;padding:20px}
+.ji-inner-page .review-ticker-item .fine{color:#9fb7d2}
+.ji-inner-page .wrap .trap{position:absolute;left:-10000px}
+@media(max-width:760px){
+ .ji-inner-page .ji-header{padding:13px 17px;gap:10px;flex-wrap:wrap}
+ .ji-inner-page .ji-header nav{order:3;width:100%;display:flex;justify-content:space-between;gap:7px;flex-wrap:wrap}
+ .ji-inner-page .ji-header nav a{font-size:8px}
+ .ji-inner-page .header-cta{font-size:9px}
+ .ji-inner-page .wrap{padding:48px 0 70px}
+ .ji-inner-page .wrap .grid,.ji-inner-page .wrap .split{grid-template-columns:1fr}
+ .ji-inner-page .wrap>h1{font-size:clamp(40px,11vw,62px)}
+}
+@media(prefers-reduced-motion:reduce){.ji-inner-page *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
