@@ -340,73 +340,7 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
 .ji-home .review-byline{display:flex;flex-direction:column;gap:4px;border-top:1px solid #ffffff20;padding-top:13px}
 .ji-home .review-byline strong{color:#fff;font-size:13px}.ji-home .review-byline span{color:#8fcaff;font-size:11px}
 @media(max-width:760px){.ji-home .ji-header{flex-wrap:wrap}.ji-home .ji-header nav{order:3;width:100%;flex:0 0 100%}.ji-home .header-social{margin-left:auto}.ji-home .reviews-grid{grid-template-columns:1fr}.ji-home .home-reviews-heading{align-items:flex-start;flex-direction:column}}
-@media(max-width:760px){
-/* Home page: tighten hero and all section rhythm */
-  body.ji-home .ji-main{padding:0 16px!important}
-  body.ji-home .ji-hero{min-height:0!important;height:auto!important;padding:22px 0 34px!important}
-  body.ji-home .hero-topline{font-size:8px!important}
-  body.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) 76px minmax(0,1fr)!important;gap:5px!important;margin:25px 0 18px!important}
-  body.ji-home .hero-title-row h1{font-size:clamp(30px,9.8vw,48px)!important;line-height:.94!important}
-  body.ji-home .portrait-orbit{width:76px!important;height:76px!important}
-  body.ji-home .hero-bottom{grid-template-columns:1fr!important;gap:12px!important}
-  body.ji-home .hero-intro{font-size:18px!important;line-height:1.25!important;margin:6px 0!important}
-  body.ji-home .hero-description p{font-size:12px!important;line-height:1.65!important}
-  body.ji-home .hero-scroll{margin-top:18px!important}
-  body.ji-home .ji-about,
-  body.ji-home .ji-services,
-  body.ji-home .ji-projects,
-  body.ji-home .ji-contact{padding-top:43px!important;padding-bottom:43px!important;margin-top:0!important;margin-bottom:0!important}
-  body.ji-home .section-kicker{font-size:8px!important;margin-bottom:17px!important}
-  body.ji-home .ji-about h2,
-  body.ji-home .ji-projects h2{font-size:clamp(37px,10vw,52px)!important;line-height:.98!important;margin:0 0 17px!important}
-  body.ji-home .ji-services h2{font-size:clamp(38px,10vw,52px)!important;line-height:.98!important;margin:0 0 18px!important}
-  body.ji-home .about-intro-layout{grid-template-columns:1fr!important;gap:18px!important;margin-top:18px!important}
-  body.ji-home .about-intro-layout .about-portrait-scene{width:min(72%,245px)!important;margin:0 auto!important;aspect-ratio:.9}
-  body.ji-home .about-intro-layout .about-copy{margin:0!important;width:100%!important}
-  body.ji-home .about-copy .about-lead{font-size:15px!important;line-height:1.5!important}
-  body.ji-home .about-copy p{font-size:12px!important;line-height:1.65!important;margin:8px 0!important}
-  body.ji-home .about-detail-grid{grid-template-columns:1fr!important;gap:10px!important;margin-top:20px!important}
-  body.ji-home .about-detail-grid>*{padding:16px!important}
-  body.ji-home .ji-services{margin-left:-16px!important;margin-right:-16px!important;padding-left:16px!important;padding-right:16px!important}
-  body.ji-home .service-row{grid-template-columns:30px minmax(0,1fr) 16px!important;gap:9px!important;padding:14px 0!important}
-  body.ji-home .service-row>b{font-size:21px!important}
-  body.ji-home .service-row h3{font-size:12px!important;line-height:1.35!important}
-  body.ji-home .service-row p{font-size:11px!important;line-height:1.55!important;margin:5px 0 0!important}
-  body.ji-home .project-stack{padding-bottom:0!important}
-  body.ji-home .project-stack .stack-card{position:relative!important;top:auto!important;min-height:0!important;margin:0 0 16px!important;padding:12px!important}
-  body.ji-home .project-stack .stack-card:last-child{margin-bottom:0!important}
-  body.ji-home .project-stack .project-art{height:155px!important;margin:9px 0!important}
-  body.ji-home .stack-foot h3{font-size:11px!important}
-  body.ji-home .stack-foot p{font-size:10px!important;line-height:1.5!important}
-  body.ji-home .ji-contact>p{font-size:12px!important;line-height:1.65!important}
-  body.ji-home .contact-meta{margin-top:22px!important;gap:12px!important}
-  body.ji-home .contact-form-grid{grid-template-columns:1fr!important;gap:11px!important}
-  body.ji-home #reviewForm input,body.ji-home #reviewForm select,body.ji-home #reviewForm textarea,
-  body.ji-home .contact-form-onepage input,body.ji-home .contact-form-onepage select,body.ji-home .contact-form-onepage textarea{font-size:14px!important}
-  body.ji-home .home-overview{padding:38px 0 42px!important}
-  body.ji-home .home-overview h2{font-size:clamp(32px,9vw,46px)!important;margin:17px 0 10px!important}
-  body.ji-home .home-overview>p{font-size:12px!important;line-height:1.65!important}
-  body.ji-home .home-overview-grid{grid-template-columns:1fr!important;gap:10px!important;margin:20px 0 30px!important}
-  body.ji-home .home-overview-grid a{min-height:0!important;padding:16px!important;gap:10px!important}
-  body.ji-home .home-overview-grid strong{font-size:15px!important}
-  body.ji-home .home-final-cta{padding:20px!important;gap:14px!important}
-  body.ji-home .home-final-cta h2{font-size:clamp(28px,8vw,40px)!important}
-  body.ji-home .home-reviews{padding:38px 0!important}
-  body.ji-home .home-reviews-heading{margin:12px 0!important;gap:10px!important}
-  body.ji-home .home-reviews-heading h2{font-size:clamp(34px,9vw,46px)!important}
-  body.ji-home .reviews-grid{grid-template-columns:1fr!important;gap:10px!important;margin-top:14px!important}
-  body.ji-home .review-card{padding:16px!important}
-  body.ji-home .review-card blockquote{font-size:12px!important;line-height:1.6!important;margin-bottom:12px!important}
-  body.ji-home .ji-footer{padding:22px 14px!important;gap:12px!important}
-}
 
-}
-@media(max-width:390px){
-  body.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr)!important}
-  body.ji-home .portrait-orbit{width:64px!important;height:64px!important}
-  
-  
-}
 
 /* Desktop hero restoration: keep compact mobile rules scoped to phones only */
 @media (min-width:761px){
@@ -438,4 +372,31 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
   body.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr);gap:5px}
   body.ji-home .portrait-orbit{width:54px;height:54px}
   body.ji-home .hero-title-row h1{font-size:clamp(26px,8vw,34px)!important}
+}
+
+/* Focused mobile hero correction */
+@media screen and (max-width:760px){
+  body.ji-home .ji-main{padding-left:15px!important;padding-right:15px!important}
+  body.ji-home .ji-hero{min-height:0!important;height:auto!important;padding:18px 0 20px!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important}
+  body.ji-home .hero-topline{display:flex!important;justify-content:space-between!important;align-items:center!important;gap:8px!important;font-size:7px!important;line-height:1.4!important;letter-spacing:.08em!important}
+  body.ji-home .hero-topline span:first-child{max-width:48%}
+  body.ji-home .hero-topline span:last-child{max-width:48%;text-align:right}
+  body.ji-home .hero-title-row{display:grid!important;grid-template-columns:minmax(0,1fr) 68px minmax(0,1fr)!important;align-items:center!important;gap:7px!important;margin:34px 0 26px!important}
+  body.ji-home .hero-title-row h1{font-size:clamp(27px,8.5vw,43px)!important;line-height:.94!important;letter-spacing:-.09em!important;white-space:nowrap!important}
+  body.ji-home .hero-title-row h1:first-child{text-align:left!important}
+  body.ji-home .hero-title-row h1:last-child{text-align:left!important}
+  body.ji-home .portrait-orbit{display:grid!important;width:68px!important;height:68px!important;min-width:68px!important;aspect-ratio:1!important;margin:0 auto!important}
+  body.ji-home .portrait-orbit img{width:76%!important;height:76%!important;max-width:none!important;object-fit:cover!important}
+  body.ji-home .hero-bottom{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:11px!important;align-items:start!important;margin:0 0 23px!important}
+  body.ji-home .hero-intro{font-size:clamp(18px,5.5vw,23px)!important;line-height:1.22!important;margin:0!important;letter-spacing:-.04em!important}
+  body.ji-home .hero-description{min-width:0!important}
+  body.ji-home .hero-description p{font-size:12px!important;line-height:1.65!important;margin:0 0 15px!important;max-width:100%!important}
+  body.ji-home .hero-description .pill-link{display:inline-flex!important;min-height:43px!important;align-items:center!important;padding:0 17px!important;font-size:9px!important}
+  body.ji-home .hero-scroll{display:grid!important;grid-template-columns:auto minmax(35px,1fr) auto!important;align-items:center!important;gap:9px!important;margin-top:0!important;padding-top:13px!important;font-size:7px!important;letter-spacing:.1em!important}
+  body.ji-home .hero-scroll .scroll-line{display:block!important;width:100%!important;min-width:20px!important}
+}
+@media screen and (max-width:380px){
+  body.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr)!important;gap:5px!important}
+  body.ji-home .hero-title-row h1{font-size:clamp(25px,8vw,32px)!important}
+  body.ji-home .portrait-orbit{width:56px!important;height:56px!important;min-width:56px!important}
 }
