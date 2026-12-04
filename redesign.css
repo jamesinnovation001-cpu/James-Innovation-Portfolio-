@@ -185,3 +185,43 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
  .contact-form-grid{grid-template-columns:1fr}
  .ji-home .contact-meta{justify-content:center}
 }
+
+
+/* Refinement: tighter project cards and calmer typography */
+.ji-home .ji-projects h2,
+.ji-home .ji-about h2{font-size:clamp(44px,7.2vw,94px);line-height:.96}
+.ji-home .ji-services h2{font-size:clamp(48px,7.5vw,96px)}
+.ji-home .ji-projects h2{margin-bottom:38px}
+.ji-home .project-stack{gap:22px}
+.ji-home .stack-card{padding:18px;border-radius:19px}
+.ji-home .project-art{height:clamp(170px,25vw,285px);margin:12px 0;border-radius:12px}
+.ji-home .art-label{font-size:clamp(23px,3.8vw,43px)}
+.ji-home .art-orb{width:clamp(120px,18vw,220px)}
+.ji-home .art-caption{font-size:clamp(12px,1.6vw,19px)}
+.ji-home .fashion-window b{font-size:clamp(32px,6vw,68px)}
+.ji-home .next-art b{font-size:clamp(48px,8vw,100px)}
+.ji-home .stack-foot h3{font-size:12px}
+.ji-home .stack-foot p{font-size:10px}
+.ji-home .about-copy p{font-size:13px;line-height:1.8}
+.ji-home .about-copy .about-lead{font-size:18px}
+.ji-home .ji-contact>p,.ji-home .review-submit-panel>div>p:not(.review-form-kicker){font-size:13px}
+.ji-home .service-row h3{font-size:12px}
+.ji-home .service-row p{font-size:11px}
+.ji-home .hero-description p{font-size:13px}
+.ji-home .home-review-card .review-quote{font-size:13px}
+.ji-home .review-submit-panel h3{font-size:clamp(23px,3vw,34px)}
+.ji-home #reviewForm input,.ji-home #reviewForm select,.ji-home #reviewForm textarea,
+.ji-home .contact-form-onepage input,.ji-home .contact-form-onepage select,.ji-home .contact-form-onepage textarea{font-size:12px}
+@media(max-width:760px){
+ .ji-home .ji-projects h2,.ji-home .ji-about h2{font-size:clamp(40px,10vw,68px)}
+ .ji-home .ji-services h2{font-size:clamp(43px,11vw,60px)}
+ .ji-home .project-stack{gap:16px}
+ .ji-home .stack-card{padding:11px;border-radius:15px}
+ .ji-home .project-art{height:175px;margin:9px 0}
+ .ji-home .stack-head{padding-bottom:10px}
+ .ji-home .stack-foot h3{font-size:10px}
+ .ji-home .stack-foot p{font-size:9px}
+ .ji-home .ji-contact>p{font-size:12px}
+ .ji-home .about-copy p{font-size:12px}
+ .ji-home .about-copy .about-lead{font-size:16px}
+}
