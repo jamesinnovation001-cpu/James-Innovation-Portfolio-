@@ -270,3 +270,24 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
 /* Services section title in the requested navy blue */
 .ji-home .ji-services h2,
 .ji-home .ji-services h2 span{color:#123f70}
+
+
+/* Project cards: sequential sticky overlap while scrolling, like the reference */
+.ji-home .ji-projects{overflow:visible}
+.ji-home .project-stack{display:block;position:relative;padding-bottom:8vh}
+.ji-home .project-stack .stack-card{position:sticky;top:92px;margin-bottom:17vh;min-height:0;transform-origin:center top;will-change:transform}
+.ji-home .project-stack .stack-card:nth-child(1){z-index:1;top:92px}
+.ji-home .project-stack .stack-card:nth-child(2){z-index:2;top:112px}
+.ji-home .project-stack .stack-card:nth-child(3){z-index:3;top:132px;margin-bottom:0}
+.ji-home .project-stack .project-art{height:clamp(190px,26vw,290px)}
+@media(max-width:760px){
+ .ji-home .project-stack{padding-bottom:5vh}
+ .ji-home .project-stack .stack-card{margin-bottom:12vh;border-radius:16px}
+ .ji-home .project-stack .stack-card:nth-child(1){top:76px}
+ .ji-home .project-stack .stack-card:nth-child(2){top:92px}
+ .ji-home .project-stack .stack-card:nth-child(3){top:108px}
+ .ji-home .project-stack .project-art{height:180px}
+}
+@media(prefers-reduced-motion:reduce){
+ .ji-home .project-stack .stack-card{position:relative;top:auto!important;margin-bottom:22px;will-change:auto}
+}
