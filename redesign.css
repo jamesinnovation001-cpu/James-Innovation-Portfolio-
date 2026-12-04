@@ -574,3 +574,58 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
   body.ji-home .hero-title-row h1{font-size:clamp(23px,7.4vw,28px)!important}
   body.ji-home .hero-title-row .portrait-orbit{width:54px!important;height:54px!important;min-width:54px!important;max-width:54px!important}
 }
+
+/* Tighten and centre the mobile name lockup: greeting + portrait + name */
+@media screen and (max-width:760px){
+  body.ji-home .hero-title-row{
+    display:flex!important;
+    flex-direction:row!important;
+    justify-content:center!important;
+    align-items:center!important;
+    gap:8px!important;
+    width:100%!important;
+    margin:23px auto 20px!important;
+    padding:0!important;
+    text-align:center!important;
+    box-sizing:border-box!important;
+  }
+  body.ji-home .hero-title-row h1,
+  body.ji-home .hero-title-row h1:first-child,
+  body.ji-home .hero-title-row h1:last-child{
+    display:block!important;
+    flex:0 1 auto!important;
+    width:auto!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    font-size:clamp(22px,7.8vw,31px)!important;
+    line-height:.98!important;
+    letter-spacing:-.085em!important;
+    white-space:nowrap!important;
+    text-align:center!important;
+  }
+  body.ji-home .hero-title-row .portrait-orbit{
+    display:grid!important;
+    flex:0 0 49px!important;
+    width:49px!important;
+    height:49px!important;
+    min-width:49px!important;
+    max-width:49px!important;
+    margin:0!important;
+    position:relative!important;
+    aspect-ratio:1!important;
+  }
+  body.ji-home .hero-title-row .portrait-orbit img{
+    display:block!important;
+    width:76%!important;
+    height:76%!important;
+    object-fit:cover!important;
+  }
+}
+@media screen and (max-width:370px){
+  body.ji-home .hero-title-row{gap:6px!important;margin:20px auto 18px!important}
+  body.ji-home .hero-title-row h1{font-size:clamp(20px,7.4vw,25px)!important}
+  body.ji-home .hero-title-row .portrait-orbit{
+    flex-basis:44px!important;width:44px!important;height:44px!important;min-width:44px!important;max-width:44px!important;
+  }
+}
