@@ -141,3 +141,47 @@ body.ji-home{display:block;min-height:100vh;background:var(--black)!important;co
 .ji-home .fashion-window{border-color:#9bdcffaa}
 .ji-home .contact-pill{background:linear-gradient(100deg,#075db8,#087bff,#55baff)}
 @media(max-width:760px){.home-review-heading{display:block}.review-all-link{display:none}.home-review-grid{grid-template-columns:1fr}.home-review-card{min-height:0}.review-all-mobile{display:inline-block;margin-top:24px}}
+
+
+/* Single-page portfolio sections */
+html{scroll-behavior:smooth;scroll-padding-top:105px}
+.ji-home .ji-header{position:sticky;top:0;z-index:100;background:rgba(5,9,20,.94);backdrop-filter:blur(16px);border-bottom:1px solid #087bff35}
+.ji-home .ji-header nav{gap:clamp(10px,2vw,28px)}
+.ji-home .ji-header nav a{white-space:nowrap}
+.ji-home .ji-header nav a:hover{color:#55baff}
+.ji-about{overflow:visible}
+.about-detail-grid{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:70px}
+.about-detail-grid article{padding:24px;border:1px solid #087bff44;border-radius:18px;background:linear-gradient(145deg,#102744,#08152a)}
+.about-detail-grid h3,.review-form-kicker{font:10px 'DM Mono',monospace;letter-spacing:.16em;color:#8ccfff;margin:0 0 18px}
+.about-detail-grid p{font-size:12px;line-height:1.8;color:#bdc9dc}
+.about-detail-grid b{color:#fff}
+.services-note{font-size:11px;color:#62616a;margin:22px 0 0}
+.ji-home-reviews{scroll-margin-top:90px}
+.ji-home-reviews .home-review-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.review-submit-panel{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;margin-top:55px;padding:clamp(22px,4vw,42px);border:1px solid #087bff55;border-radius:22px;background:linear-gradient(145deg,#102744,#071329)}
+.review-submit-panel h3{font-size:clamp(25px,4vw,42px);line-height:1.05;letter-spacing:-.05em;margin:0 0 15px}
+.review-submit-panel>div>p:not(.review-form-kicker){color:#bdc9dc;font-size:13px;line-height:1.8}
+#reviewForm label,.contact-form-onepage label{display:block;color:#eaf6ff;font-size:12px;font-weight:700;margin:0 0 15px}
+#reviewForm input,#reviewForm select,#reviewForm textarea,.contact-form-onepage input,.contact-form-onepage select,.contact-form-onepage textarea{display:block;width:100%;margin-top:7px;padding:13px 14px;border:1px solid #31577e;border-radius:10px;background:#07152b;color:#fff;font:inherit;font-size:13px}
+#reviewForm textarea,.contact-form-onepage textarea{min-height:115px;resize:vertical}
+#reviewForm .trap{position:absolute;left:-10000px}
+#reviewForm button:disabled{opacity:.55;cursor:wait}
+.form-status{min-height:20px;color:#9bdcff;font-size:11px;line-height:1.6}
+.contact-form-onepage{max-width:760px;margin:35px auto 0;text-align:left;padding:clamp(20px,4vw,38px);border:1px solid #087bff55;border-radius:22px;background:linear-gradient(145deg,#102744,#071329)}
+.contact-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.contact-form-onepage .contact-pill{cursor:pointer;color:#fff}
+.contact-form-onepage .contact-pill:disabled{opacity:.55}
+.contact-form-onepage .form-status{margin:13px 0 0}
+.ji-home .contact-meta{display:flex;justify-content:space-between}
+.ji-home .contact-pill{background:linear-gradient(100deg,#075db8,#087bff,#55baff);color:#fff}
+@media(max-width:760px){
+ .ji-home .ji-header{flex-wrap:nowrap;gap:10px;overflow:visible;padding:12px 14px}
+ .ji-home .ji-header nav{order:initial;flex:1;min-width:0;width:auto;overflow-x:auto;justify-content:flex-start;gap:16px;padding:5px 0;scrollbar-width:none}
+ .ji-home .ji-header nav::-webkit-scrollbar{display:none}
+ .ji-home .ji-header nav a{font-size:8px}
+ .ji-home .header-cta{display:none}
+ .about-detail-grid,.review-submit-panel{grid-template-columns:1fr}
+ .ji-home-reviews .home-review-grid{grid-template-columns:1fr}
+ .contact-form-grid{grid-template-columns:1fr}
+ .ji-home .contact-meta{justify-content:center}
+}
