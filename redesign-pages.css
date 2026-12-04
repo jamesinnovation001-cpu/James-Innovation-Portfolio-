@@ -240,3 +240,40 @@ body.ji-inner-page main{position:relative;z-index:1}
   body.ji-inner-page .ji-header nav{gap:15px!important}
   body.ji-inner-page .page-wrap{width:calc(100% - 30px)!important}
 }
+
+/* Mobile navigation: compact, evenly centred menu links */
+@media screen and (max-width:760px){
+  body.ji-home .ji-header nav,
+  body.ji-inner-page .ji-header nav{
+    display:flex!important;
+    flex:0 0 100%!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:100%!important;
+    justify-content:center!important;
+    align-items:center!important;
+    flex-wrap:nowrap!important;
+    gap:clamp(7px,2.1vw,11px)!important;
+    margin:0 auto!important;
+    padding:7px 0 3px!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    white-space:nowrap!important;
+    text-align:center!important;
+    scrollbar-width:none!important;
+    -webkit-overflow-scrolling:touch;
+  }
+  body.ji-home .ji-header nav a,
+  body.ji-inner-page .ji-header nav a{
+    flex:0 0 auto!important;
+    display:inline-block!important;
+    font-size:clamp(7px,2.05vw,8.5px)!important;
+    line-height:1.25!important;
+    letter-spacing:.045em!important;
+    margin:0!important;
+    padding:2px 0!important;
+    white-space:nowrap!important;
+  }
+  body.ji-home .ji-header nav::-webkit-scrollbar,
+  body.ji-inner-page .ji-header nav::-webkit-scrollbar{display:none!important}
+}
