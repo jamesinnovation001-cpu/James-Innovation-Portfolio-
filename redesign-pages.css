@@ -317,3 +317,49 @@ body.ji-inner-page main{position:relative;z-index:1}
 @media(prefers-reduced-motion:reduce){
   .ji-inner-page .project-showcase .project-card{position:relative;top:auto!important;margin-bottom:16px}
 }
+
+/* Mobile project stack — enforce sticky overlap and allow scroll layering */
+@media screen and (max-width:760px){
+  body.ji-inner-page main,
+  body.ji-inner-page .page-wrap,
+  body.ji-inner-page .section-block{
+    overflow:visible!important;
+    transform:none!important;
+    contain:none!important;
+  }
+  body.ji-inner-page .project-showcase{
+    display:block!important;
+    position:relative!important;
+    width:100%!important;
+    overflow:visible!important;
+    isolation:isolate!important;
+    padding:0 0 28vh!important;
+    margin:18px 0 0!important;
+  }
+  body.ji-inner-page .project-showcase>.project-card{
+    display:block!important;
+    position:-webkit-sticky!important;
+    position:sticky!important;
+    align-self:start!important;
+    width:100%!important;
+    box-sizing:border-box!important;
+    overflow:hidden!important;
+    margin:0 0 52vh!important;
+    top:104px!important;
+    min-height:0!important;
+    transform:none!important;
+    will-change:transform;
+    box-shadow:0 18px 48px rgba(0,0,0,.62),0 0 0 1px rgba(85,186,255,.22)!important;
+  }
+  body.ji-inner-page .project-showcase>.project-card:nth-child(1){z-index:1!important;top:104px!important}
+  body.ji-inner-page .project-showcase>.project-card:nth-child(2){z-index:2!important;top:116px!important}
+  body.ji-inner-page .project-showcase>.project-card:nth-child(3){z-index:3!important;top:128px!important;margin-bottom:0!important}
+  body.ji-inner-page .project-showcase .project-visual{height:170px!important;min-height:0!important}
+  body.ji-inner-page .project-showcase .project-visual.pc-farms-banner{height:auto!important;aspect-ratio:16/9!important}
+}
+@media screen and (max-width:390px){
+  body.ji-inner-page .project-showcase>.project-card{padding:12px!important;margin-bottom:58vh!important}
+  body.ji-inner-page .project-showcase>.project-card:nth-child(1){top:98px!important}
+  body.ji-inner-page .project-showcase>.project-card:nth-child(2){top:110px!important}
+  body.ji-inner-page .project-showcase>.project-card:nth-child(3){top:122px!important}
+}
