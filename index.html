@@ -10,9 +10,37 @@
 <meta property="og:type" content="website"><meta property="og:url" content="https://james-innovation-portfolio.vercel.app/">
 <title>James Innovation — Digital Experiences by James John Victor</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="redesign.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","name":"James John Victor","jobTitle":"Website Developer and E-commerce Marketing Specialist","url":"https://james-innovation-portfolio.vercel.app/","image":"https://james-innovation-portfolio.vercel.app/assets/file_0000000044d081f4bd8c7aef1f522c87.png","sameAs":["https://linkedin.com/in/james-john-639482322"],"knowsAbout":["Website development","E-commerce","Shopify","WordPress","Search engine optimization","Digital marketing"]},{"@type":"Organization","name":"James Innovation","url":"https://james-innovation-portfolio.vercel.app/","sameAs":["https://www.instagram.com/jamesinnovation001/","https://www.facebook.com/jamesinnovation00"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","name":"James John Victor","jobTitle":"Website Developer and E-commerce Marketing Specialist","url":"https://james-innovation-portfolio.vercel.app/","image":"https://james-innovation-portfolio.vercel.app/assets/file_0000000044d081f4bd8c7aef1f522c87.png","sameAs":["https://linkedin.com/in/james-john-639482322"],"knowsAbout":["Website development","E-commerce","Shopify","WordPress","Search engine optimization","Digital marketing"]},{"@type":"Organization","name":"James Innovation","url":"https://james-innovation-portfolio.vercel.app/","sameAs":["https://www.instagram.com/jamesinnovation001/","https://www.facebook.com/jamesinnovation00"]}]}
+/* Ambient blue network animation inspired by the supplied motion reference */
+(()=>{
+ const canvas=document.getElementById('ambientNetwork'); if(!canvas)return;
+ const ctx=canvas.getContext('2d'); if(!ctx)return;
+ const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let w=0,h=0,dpr=1,points=[],scrollY=window.scrollY||0,targetScroll=scrollY,raf=0;
+ const count=()=>Math.max(32,Math.min(76,Math.round(w/18)));
+ function resize(){dpr=Math.min(window.devicePixelRatio||1,1.6);w=innerWidth;h=innerHeight;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);canvas.style.width=w+'px';canvas.style.height=h+'px';ctx.setTransform(dpr,0,0,dpr,0,0);points=Array.from({length:count()},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.22,vy:(Math.random()-.5)*.22,r:Math.random()*2.2+.6,p:Math.random()*6.28}))}
+ function draw(){
+   ctx.clearRect(0,0,w,h);scrollY+=(targetScroll-scrollY)*.055;
+   const drift=scrollY*.11;
+   for(let i=0;i<points.length;i++){
+    const a=points[i];if(!reduce){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>w)a.vx*=-1;if(a.y<0||a.y>h)a.vy*=-1}
+    const yy=((a.y-drift*(.22+(i%5)*.06))%(h+40)+(h+40))%(h+40)-20;
+    for(let j=i+1;j<points.length;j++){const b=points[j];const by=((b.y-drift*(.22+(j%5)*.06))%(h+40)+(h+40))%(h+40)-20;const dx=a.x-b.x,dy=yy-by,dist=Math.hypot(dx,dy);if(dist<145){ctx.strokeStyle='rgba(75,169,255,'+((1-dist/145)*.20)+')';ctx.lineWidth=.7;ctx.beginPath();ctx.moveTo(a.x,yy);ctx.lineTo(b.x,by);ctx.stroke()}}
+    const pulse=reduce?1:(.72+.28*Math.sin(a.p+=.012));
+    const glow=ctx.createRadialGradient(a.x,yy,0,a.x,yy,a.r*7);glow.addColorStop(0,'rgba(165,220,255,'+(.42*pulse)+')');glow.addColorStop(1,'rgba(25,132,255,0)');
+    ctx.fillStyle=glow;ctx.beginPath();ctx.arc(a.x,yy,a.r*7,0,Math.PI*2);ctx.fill();
+    ctx.fillStyle='rgba(133,205,255,'+(.48*pulse)+')';ctx.beginPath();ctx.arc(a.x,yy,a.r,0,Math.PI*2);ctx.fill();
+   }
+   if(!reduce)raf=requestAnimationFrame(draw);
+ }
+ window.addEventListener('scroll',()=>{targetScroll=window.scrollY||0;if(reduce){cancelAnimationFrame(raf);draw()}},{passive:true});
+ window.addEventListener('resize',()=>{resize();if(reduce)draw()},{passive:true});
+ resize();draw();
+})();
+</script>
 </head>
 <body class="ji-home">
+<canvas id="ambientNetwork" class="ambient-network" aria-hidden="true"></canvas>
 <header class="ji-header">
 <a class="ji-brand" href="#home" aria-label="James Innovation home"><span class="ji-brand-mark">JI</span><span>JAMES<span class="brand-light">INNOVATION</span></span></a>
 <nav aria-label="Main navigation"><a href="#home" aria-current="page">HOME</a><a href="#about">ABOUT</a><a href="#services">SERVICES</a><a href="#projects">PROJECTS</a><a href="#reviews">REVIEWS</a><a href="#contact">CONTACT</a></nav>
