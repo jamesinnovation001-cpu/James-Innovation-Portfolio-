@@ -459,3 +459,33 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
   body.ji-home .hero-title-row h1{font-size:clamp(24px,7.8vw,29px)!important}
   body.ji-home .portrait-orbit{width:54px!important;height:54px!important;min-width:54px!important;max-width:54px!important}
 }
+
+/* Mobile: keep the greeting and name together; portrait sits beneath */
+@media screen and (max-width:760px){
+  body.ji-home .hero-title-row{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    grid-template-rows:auto auto!important;
+    justify-items:center!important;
+    align-items:center!important;
+    gap:14px!important;
+    margin:24px 0 22px!important;
+    text-align:center!important;
+  }
+  body.ji-home .hero-title-row h1:first-child{
+    grid-column:1!important;grid-row:1!important;
+    width:100%!important;text-align:center!important;
+    font-size:clamp(34px,10vw,46px)!important;
+    letter-spacing:-.075em!important;white-space:nowrap!important;
+  }
+  body.ji-home .hero-title-row h1:first-child::after{
+    content:" JAMES."!important;
+    color:inherit!important;
+  }
+  body.ji-home .hero-title-row h1:last-child{display:none!important}
+  body.ji-home .hero-title-row .portrait-orbit{
+    grid-column:1!important;grid-row:2!important;
+    width:76px!important;height:76px!important;min-width:76px!important;
+    margin:0 auto!important;
+  }
+}
