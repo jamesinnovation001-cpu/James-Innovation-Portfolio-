@@ -245,3 +245,10 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
  .ji-home .about-portrait-tag{bottom:0}
  .ji-home .about-copy{width:100%;margin:20px 0 0}
 }
+
+
+/* Keep the About portrait and detail cards in separate visual rows */
+.ji-home .about-detail-grid{margin-top:clamp(190px,18vw,250px);position:relative;z-index:2}
+@media(max-width:760px){
+ .ji-home .about-detail-grid{margin-top:48px}
+}
