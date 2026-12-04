@@ -225,3 +225,23 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
  .ji-home .about-copy p{font-size:12px}
  .ji-home .about-copy .about-lead{font-size:16px}
 }
+
+
+/* 3D portrait feature in the About section */
+.ji-home .ji-about{isolation:isolate}
+.ji-home .about-portrait-scene{position:absolute;left:3.5%;top:43%;width:min(36%,390px);aspect-ratio: .82;z-index:1;perspective:1100px;display:grid;place-items:center}
+.ji-home .about-portrait-glow{position:absolute;inset:12%;border-radius:50%;background:radial-gradient(ellipse,#087bff66 0%,#42baff25 38%,transparent 72%);filter:blur(28px);transform:translateZ(-35px) scale(1.18)}
+.ji-home .about-portrait-card{position:relative;width:76%;height:82%;padding:10px;border:1px solid #54baff99;border-radius:26px;background:linear-gradient(145deg,#163b60cc,#071326dd 58%,#0b2850cc);box-shadow:18px 24px 55px #000a,0 0 38px #087bff44,inset 0 1px 0 #c8edff66;transform:rotateY(13deg) rotateX(4deg) rotateZ(-3deg);transform-style:preserve-3d;transition:transform .55s ease,box-shadow .55s ease;backdrop-filter:blur(12px)}
+.ji-home .about-portrait-card:before{content:"";position:absolute;inset:9px;border:1px solid #9bdcff55;border-radius:18px;pointer-events:none;transform:translateZ(18px)}
+.ji-home .about-portrait-card img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:17px;box-shadow:0 14px 35px #0008;transform:translateZ(26px)}
+.ji-home .about-portrait-scene:hover .about-portrait-card{transform:rotateY(0) rotateX(0) rotateZ(0) translateY(-8px);box-shadow:24px 30px 65px #000b,0 0 48px #087bff66}
+.ji-home .about-portrait-ring{position:absolute;width:95%;height:64%;border:1px solid #2c9bff66;border-radius:50%;transform:rotate(-24deg) translateZ(-20px);pointer-events:none}
+.ji-home .about-portrait-ring-two{width:108%;height:74%;border-color:#9bdcff35;transform:rotate(34deg) translateZ(-35px)}
+.ji-home .about-portrait-tag{position:absolute;bottom:2%;left:12%;z-index:3;padding:10px 14px;border:1px solid #3b9dff77;border-radius:999px;background:#07172be8;color:#d8efff;font:9px 'DM Mono',monospace;letter-spacing:.16em;box-shadow:0 8px 24px #0008}
+.ji-home .about-portrait-tag i{color:#58baff;font-style:normal;margin-left:8px}
+@media(max-width:760px){
+ .ji-home .about-portrait-scene{position:relative;left:auto;top:auto;width:min(78%,310px);margin:34px auto 42px;aspect-ratio:.9}
+ .ji-home .about-portrait-card{width:72%;height:82%}
+ .ji-home .about-portrait-tag{bottom:0}
+ .ji-home .about-copy{width:100%;margin:20px 0 0}
+}
