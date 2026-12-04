@@ -72,3 +72,30 @@ body.ji-inner-page .panel p{color:#c8d8eb!important}
 .ji-social-links svg{width:16px;height:16px;display:block;fill:#fff}
 .ji-inner-page footer .ji-social-links{margin-left:auto}
 @media(max-width:760px){.ji-inner-page .project-visual.pc-farms-banner{aspect-ratio:4/3}.ji-inner-page .project-visual.pc-farms-banner img{height:100%;object-fit:contain}.ji-inner-page footer .ji-social-links{margin-left:0}}
+
+/* Persistent navigation and aligned social destinations */
+body.ji-inner-page .ji-header{position:sticky!important;top:0!important;z-index:1000!important;isolation:isolate;background:rgba(5,9,20,.96)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+body.ji-inner-page main{position:relative;z-index:1}
+.ji-inner-page .header-social{margin-left:auto;flex:0 0 auto}
+.ji-social-links{display:flex;align-items:center;justify-content:center;gap:13px}
+.ji-social-links a{width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.38);border-radius:50%;color:#fff!important;background:rgba(255,255,255,.045);transition:background .2s,border-color .2s,transform .2s}
+.ji-social-links a:hover{background:#087bff;border-color:#55baff;transform:translateY(-2px)}
+.ji-social-links svg{width:16px;height:16px;display:block;color:#fff}
+.ji-inner-page .ji-footer{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;text-align:center;padding:28px 18px}
+.ji-inner-page .footer-social{margin:0 auto;justify-content:center}
+@media(min-width:761px){.ji-inner-page .ji-header nav{margin-left:auto;margin-right:auto}.ji-inner-page .header-social{margin-left:0}}
+@media(max-width:760px){.ji-inner-page .ji-header{position:sticky!important;top:0!important;z-index:1000!important;align-items:center}.ji-inner-page .header-social{margin-left:auto}.ji-inner-page .ji-header nav{order:3}.ji-inner-page .ji-footer{flex-direction:column;align-items:center}}
+/* Reviews presentation */
+.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.review-card{min-width:0;padding:23px;border:1px solid #238dff55;border-radius:17px;background:linear-gradient(145deg,#102744ed,#08152bed);box-shadow:0 14px 38px #0004}
+.review-stars{color:#fff;font-size:17px;letter-spacing:3px;margin-bottom:15px}
+.review-card blockquote{margin:0 0 20px;color:#f1f7ff;font-size:15px;line-height:1.7}
+.review-byline{display:flex;flex-direction:column;gap:4px;border-top:1px solid #ffffff20;padding-top:13px}
+.review-byline strong{color:#fff;font-size:13px}
+.review-byline span{color:#8fcaff;font-size:11px}
+.home-reviews{padding:78px 0;border-top:1px solid #ffffff20}
+.home-reviews-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:20px 0}
+.home-reviews-heading h2{font-size:clamp(38px,6vw,70px);line-height:.95;letter-spacing:-.06em;margin:0;color:#fff}
+.home-reviews-heading h2 span{color:#55baff}
+.form-honeypot{position:absolute!important;left:-10000px!important;opacity:0!important;pointer-events:none!important}
+@media(max-width:760px){.reviews-grid{grid-template-columns:1fr}.home-reviews-heading{align-items:flex-start;flex-direction:column}}
