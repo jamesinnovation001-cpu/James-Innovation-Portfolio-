@@ -731,3 +731,34 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
 #reviewsList .review-initials{flex-basis:46px;height:46px}#reviewsList .review-marquee-copy blockquote{margin:10px 0;color:#eef5fc;line-height:1.65}#reviewsList .review-marquee-copy .review-byline{display:flex;flex-direction:column;gap:4px}
 @media(max-width:700px){.home-next-step{display:block}.home-next-step>.pill-link{display:inline-flex;margin-top:26px}.home-review-marquee .home-reviews-heading{display:block}.review-marquee-group .review-card{flex-basis:min(82vw,340px);min-height:190px;padding:19px}.review-marquee-group{animation-duration:34s}.home-review-footer{align-items:flex-start;flex-direction:column}#reviewsList{grid-template-columns:1fr}.page-detail-section,.home-next-step{padding:66px 22px}}
 @media(prefers-reduced-motion:reduce){.review-marquee-group{animation:none}.review-marquee-viewport{overflow-x:auto}}
+
+/* Final visual corrections: remove top offset and restore the ambient motion layer */
+html,body.ji-home{margin:0!important;padding-top:0!important}
+body.ji-home{min-height:100vh}
+body.ji-home>.ji-header,.ji-home>.ji-header:first-of-type{margin-top:0!important}
+.ji-home #ambientNetwork.ambient-network{position:fixed!important;inset:0!important;display:block!important;width:100vw;height:100vh;z-index:0!important;pointer-events:none!important;opacity:.42;mix-blend-mode:screen}
+.ji-home .ji-header,.ji-home main,.ji-home .ji-footer{position:relative;z-index:2}
+.ji-home .ji-hero{padding-top:clamp(28px,5vw,58px)}
+.ji-home .home-overview{position:relative;z-index:2;padding:clamp(65px,8vw,105px) clamp(20px,5vw,70px);border-top:1px solid rgba(130,190,255,.2)}
+.ji-home .home-overview-grid a{transition:transform .25s,border-color .25s,box-shadow .25s}
+.ji-home .home-overview-grid a:hover{transform:translateY(-6px);border-color:#55baff;box-shadow:0 18px 44px rgba(0,105,210,.18)}
+.ji-home .about-values{background:linear-gradient(180deg,#07172b,#050b16)}
+.ji-home .about-focus{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;margin:52px 0 34px;padding:30px;border:1px solid rgba(85,186,255,.32);border-radius:18px;background:linear-gradient(130deg,rgba(12,52,91,.8),rgba(5,17,34,.95))}
+.ji-home .about-focus span{font:10px 'DM Mono',monospace;letter-spacing:.16em;color:#8ccfff}
+.ji-home .about-focus h3{font-size:clamp(22px,3vw,38px);line-height:1.15;margin:14px 0 0;color:#fff}
+.ji-home .about-focus p{font-size:14px;line-height:1.85;color:#d1dfef;margin:0}
+.ji-home .ji-services{background:#f7faff!important;color:#081b32!important;box-shadow:0 18px 60px rgba(0,0,0,.22)}
+.ji-home .ji-services .section-kicker,.ji-home .ji-services .services-note{color:#354d69!important}
+.ji-home .ji-services h2,.ji-home .ji-services h2 span{color:#092f59!important}
+.ji-home .ji-services h2 span{color:#087bff!important}
+.ji-home .ji-services .service-list{border-top:2px solid #b5c9df}
+.ji-home .ji-services .service-row{min-height:112px;padding:25px 12px!important;border-bottom:1px solid #bdcfe1!important;background:rgba(255,255,255,.68);transition:background .2s,transform .2s}
+.ji-home .ji-services .service-row:hover{background:#e7f3ff!important;transform:translateX(5px)}
+.ji-home .ji-services .service-row>b{color:#087bff!important}
+.ji-home .ji-services .service-row h3{color:#071d36!important;font-size:clamp(15px,1.5vw,19px)!important}
+.ji-home .ji-services .service-row p{color:#344c66!important;font-size:13px!important;line-height:1.75!important}
+.ji-home .ji-services .service-arrow{color:#075db8!important}
+.ji-home .ji-services .services-note{font-size:13px!important;line-height:1.8!important}
+.ji-home .ji-services .pill-link{color:#07305a!important;border-color:#087bff!important}
+@media(max-width:760px){.ji-home .ji-services{padding:62px 18px!important}.ji-home .ji-services .service-row{grid-template-columns:34px minmax(0,1fr) 18px!important;gap:10px!important;min-height:0;padding:20px 4px!important}.ji-home .ji-services .service-row h3{font-size:14px!important}.ji-home .ji-services .service-row p{font-size:12px!important;line-height:1.65!important}.ji-home .about-focus{grid-template-columns:1fr;padding:22px;gap:14px}.ji-home .home-overview-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.ji-home #ambientNetwork.ambient-network{opacity:.2}}
