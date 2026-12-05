@@ -703,3 +703,12 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
  .ji-home .ji-projects .project-stack .stack-card:nth-child(2){top:96px!important;z-index:2}
  .ji-home .ji-projects .project-stack .stack-card:nth-child(3){top:110px!important;z-index:3;margin-bottom:0}
 }
+
+/* SEO semantic hero heading: preserve the original desktop/mobile composition. */
+.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) minmax(180px,290px) minmax(0,1fr)}
+.ji-home .hero-title-row .hero-name{grid-column:3;grid-row:1;font-size:clamp(54px,10vw,150px);line-height:.9;letter-spacing:-.09em;font-weight:900;color:#f4f3f8;white-space:nowrap;text-align:left}
+.ji-home .hero-title-row .hero-name span{color:#55baff}
+.ji-home .hero-title-row h1{grid-column:1;grid-row:1}
+.ji-home .seo-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+@media(max-width:700px){.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) 68px minmax(0,1fr)!important;gap:7px!important}.ji-home .hero-title-row .hero-name{font-size:clamp(27px,8.5vw,43px)!important;letter-spacing:-.09em!important;min-width:0}.ji-home .hero-title-row .portrait-orbit{grid-column:2!important;grid-row:1!important}}
+@media(max-width:380px){.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr)!important;gap:4px!important}.ji-home .hero-title-row .hero-name{font-size:clamp(23px,7.4vw,28px)!important}}
