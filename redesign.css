@@ -712,3 +712,22 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
 .ji-home .seo-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 @media(max-width:700px){.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) 68px minmax(0,1fr)!important;gap:7px!important}.ji-home .hero-title-row .hero-name{font-size:clamp(27px,8.5vw,43px)!important;letter-spacing:-.09em!important;min-width:0}.ji-home .hero-title-row .portrait-orbit{grid-column:2!important;grid-row:1!important}}
 @media(max-width:380px){.ji-home .hero-title-row{grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr)!important;gap:4px!important}.ji-home .hero-title-row .hero-name{font-size:clamp(23px,7.4vw,28px)!important}}
+
+/* Separate-page layout and infinite client-review ticker */
+.ji-header nav a[aria-current="page"]{color:#8ccfff!important}.ji-main{width:100%;max-width:none}
+.page-detail-section,.home-next-step{padding:clamp(64px,9vw,130px) clamp(22px,8vw,120px);background:#071a32;color:#f4f3f8}
+.page-detail-section h2,.home-next-step h2{font-size:clamp(38px,7vw,92px);line-height:.98;letter-spacing:-.07em;margin:24px 0 38px}
+.page-detail-section h2 span,.home-next-step h2 span{color:#55baff}.page-detail-section .about-detail-grid{margin-top:34px}
+.home-next-step{display:flex;align-items:flex-end;justify-content:space-between;gap:35px;background:#06152b}.home-next-step p{max-width:620px;color:#c4d0df;line-height:1.8}
+.home-review-marquee{overflow:hidden}.home-review-marquee .home-reviews-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}.home-review-marquee .text-link{color:#8ccfff;font:500 11px 'DM Mono',monospace;letter-spacing:.12em}
+.review-marquee-viewport{overflow:hidden;width:100%;padding:28px 0 34px;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}.review-marquee-track{display:flex;width:max-content;gap:22px}
+.review-marquee-group{display:flex;gap:22px;flex-shrink:0;animation:ji-review-marquee 42s linear infinite}.review-marquee-viewport:hover .review-marquee-group{animation-play-state:paused}
+.review-marquee-group .review-card{display:flex;align-items:flex-start;gap:16px;flex:0 0 390px;min-height:180px;padding:24px;border:1px solid rgba(120,190,255,.24);border-radius:18px;background:linear-gradient(145deg,rgba(12,42,76,.96),rgba(7,22,42,.96))}
+.review-initials{display:grid;place-items:center;flex:0 0 48px;height:48px;border-radius:50%;background:#0b67bd;color:#fff;font-size:15px;font-weight:900;letter-spacing:.04em;box-shadow:0 0 22px rgba(42,145,255,.3)}
+.review-marquee-copy{min-width:0}.review-marquee-copy blockquote{margin:10px 0 17px;color:#f4f7fb;font-size:15px;line-height:1.55}.review-marquee-copy .review-byline{display:flex;flex-direction:column;gap:4px}.review-marquee-copy .review-byline strong{font-size:12px}.review-marquee-copy .review-byline span{color:#91a9c4;font-size:11px}.review-marquee-copy .review-stars{color:#8ccfff;letter-spacing:2px}
+@keyframes ji-review-marquee{from{transform:translateX(0)}to{transform:translateX(calc(-100% - 22px))}}
+.home-review-footer{display:flex;justify-content:space-between;align-items:center;gap:20px;color:#9bb2cc;font:500 10px 'DM Mono',monospace;letter-spacing:.1em}
+#reviewsList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:35px 0}#reviewsList .review-card{display:flex;gap:16px;padding:24px;border:1px solid rgba(120,190,255,.22);border-radius:16px;background:rgba(7,26,50,.8)}
+#reviewsList .review-initials{flex-basis:46px;height:46px}#reviewsList .review-marquee-copy blockquote{margin:10px 0;color:#eef5fc;line-height:1.65}#reviewsList .review-marquee-copy .review-byline{display:flex;flex-direction:column;gap:4px}
+@media(max-width:700px){.home-next-step{display:block}.home-next-step>.pill-link{display:inline-flex;margin-top:26px}.home-review-marquee .home-reviews-heading{display:block}.review-marquee-group .review-card{flex-basis:min(82vw,340px);min-height:190px;padding:19px}.review-marquee-group{animation-duration:34s}.home-review-footer{align-items:flex-start;flex-direction:column}#reviewsList{grid-template-columns:1fr}.page-detail-section,.home-next-step{padding:66px 22px}}
+@media(prefers-reduced-motion:reduce){.review-marquee-group{animation:none}.review-marquee-viewport{overflow-x:auto}}
