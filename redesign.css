@@ -666,3 +666,40 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
   body.ji-home .ji-header nav::-webkit-scrollbar,
   body.ji-inner-page .ji-header nav::-webkit-scrollbar{display:none!important}
 }
+
+
+/* Single-page portfolio section refinements */
+.ji-home .ji-about,.ji-home .ji-services,.ji-home .ji-projects,.ji-home .ji-home-reviews,.ji-home .ji-contact{scroll-margin-top:105px}
+.ji-home .ji-about,.ji-home .ji-projects,.ji-home .ji-home-reviews,.ji-home .ji-contact{padding-left:clamp(20px,5vw,70px);padding-right:clamp(20px,5vw,70px)}
+.ji-home .ji-about h2,.ji-home .ji-projects h2,.ji-home .ji-contact h2{color:#fff}
+.ji-home .ji-about h2 span,.ji-home .ji-projects h2 span{color:#55baff}
+.ji-home .ji-services .service-row{grid-template-columns:56px minmax(0,1fr) 24px}
+.ji-home .ji-services .service-row>b{font-size:clamp(25px,3vw,42px);color:#075db8}
+.ji-home .ji-services .service-row h3{font-size:14px}
+.ji-home .ji-services .service-row p{font-size:12px}
+.ji-home .project-art img{display:block;width:100%;height:100%;object-fit:cover}
+.ji-home .project-art-type{flex-direction:column;gap:12px;background:radial-gradient(circle at 50% 40%,#1b65a2,#0b1b32 72%);color:#fff}
+.ji-home .project-art-type strong{font-size:clamp(32px,7vw,78px);letter-spacing:-.07em}
+.ji-home .project-art-type span{font:10px 'DM Mono',monospace;letter-spacing:.18em;color:#a9dcff}
+.ji-home .stack-foot{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.ji-home .stack-foot>div{min-width:0}
+.ji-home .stack-foot h3{font-size:clamp(16px,2vw,23px);margin:0 0 8px}
+.ji-home .stack-foot p{font-size:12px;line-height:1.7;color:#b9c7d8;max-width:650px;margin:0}
+.ji-home .project-principles{margin-top:48px}
+.ji-home .ji-contact{border-top:1px solid var(--line)}
+.ji-home .ji-contact .contact-form-onepage{max-width:850px}
+.ji-home .ji-contact .contact-form-onepage label{color:#eaf6ff}
+.ji-home #reviewForm{min-width:0}
+.ji-home #reviewForm .contact-pill{cursor:pointer;color:#fff}
+@media(max-width:760px){
+ .ji-home .ji-services .service-row{grid-template-columns:36px minmax(0,1fr) 18px;gap:10px;padding:18px 0}
+ .ji-home .ji-services .service-row>b{font-size:24px}
+ .ji-home .ji-services .service-row h3{font-size:12px}
+ .ji-home .ji-services .service-row p{font-size:11px}
+ .ji-home .stack-foot{display:block}
+ .ji-home .stack-foot .pill-link{margin-top:13px}
+ .ji-home .ji-projects .project-stack .stack-card{position:sticky;top:82px!important;margin-bottom:10vh;transform-origin:center top}
+ .ji-home .ji-projects .project-stack .stack-card:nth-child(1){top:82px!important;z-index:1}
+ .ji-home .ji-projects .project-stack .stack-card:nth-child(2){top:96px!important;z-index:2}
+ .ji-home .ji-projects .project-stack .stack-card:nth-child(3){top:110px!important;z-index:3;margin-bottom:0}
+}
