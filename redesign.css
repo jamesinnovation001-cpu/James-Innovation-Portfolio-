@@ -810,3 +810,45 @@ body.ji-home>.ji-header,body.ji-home>.ji-main,body.ji-home>main,body.ji-home>.ji
  .ji-home .ji-projects .project-stack .stack-card:nth-child(2){top:92px!important;z-index:2}
  .ji-home .ji-projects .project-stack .stack-card:nth-child(3){top:108px!important;z-index:3;margin-bottom:0!important}
 }
+
+
+/* Mobile sticky stack repair: prevent horizontal clipping from creating a scroll container */
+@media (max-width:760px){
+ html,body.ji-home{
+  overflow-x:clip!important;
+  overflow-y:visible!important;
+ }
+ body.ji-home .ji-main,
+ body.ji-home .ji-projects,
+ body.ji-home .ji-projects .project-stack{
+  overflow:visible!important;
+  contain:none!important;
+  transform:none!important;
+  filter:none!important;
+ }
+ body.ji-home .ji-projects .project-stack{
+  display:block!important;
+  position:relative!important;
+  padding:0 0 18vh!important;
+  isolation:isolate;
+ }
+ body.ji-home .ji-projects .project-stack>.stack-card{
+  display:block!important;
+  position:-webkit-sticky!important;
+  position:sticky!important;
+  margin:0 0 14vh!important;
+  min-height:0!important;
+  transform:none!important;
+  will-change:auto!important;
+  box-shadow:0 24px 55px rgba(0,0,0,.65),0 0 0 1px rgba(75,171,255,.12);
+ }
+ body.ji-home .ji-projects .project-stack>.stack-card:nth-child(1){
+  top:82px!important;z-index:1!important;
+ }
+ body.ji-home .ji-projects .project-stack>.stack-card:nth-child(2){
+  top:102px!important;z-index:2!important;
+ }
+ body.ji-home .ji-projects .project-stack>.stack-card:nth-child(3){
+  top:122px!important;z-index:3!important;margin-bottom:0!important;
+ }
+}
