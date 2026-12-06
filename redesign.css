@@ -852,3 +852,8 @@ body.ji-home>.ji-header,body.ji-home>.ji-main,body.ji-home>main,body.ji-home>.ji
   top:122px!important;z-index:3!important;margin-bottom:0!important;
  }
 }
+
+
+/* Faith's Closet supplied artwork */
+.ji-home .project-art.faith-closet-art{padding:0;background:#06152b;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ji-home .faith-closet-banner{display:block;width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center;background:#06152b;border-radius:12px}
