@@ -289,7 +289,7 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
  .ji-home .project-stack .project-art{height:180px}
 }
 @media(prefers-reduced-motion:reduce){
- .ji-home .project-stack .stack-card{position:relative;top:auto!important;margin-bottom:22px;will-change:auto}
+
 }
 
 
@@ -799,3 +799,14 @@ body.ji-home>.ji-header,body.ji-home>.ji-main,body.ji-home>main,body.ji-home>.ji
 .ji-home .ji-services .service-row:hover{background:linear-gradient(125deg,#1a568e,#0a2443 60%,#104577)!important;border-color:#69c5ff!important;transform:perspective(900px) translateY(-4px) rotateX(0);box-shadow:12px 18px 32px rgba(0,0,0,.34),0 0 24px rgba(27,137,255,.18),inset 0 1px 0 rgba(220,242,255,.2)}
 .ji-home .ji-services .service-row>b{color:#69c5ff!important}.ji-home .ji-services .service-row h3{color:#f5f9ff!important;font-size:16px!important}.ji-home .ji-services .service-row p{color:#c5d7eb!important;font-size:13px!important;line-height:1.75!important}.ji-home .ji-services .service-arrow{color:#75caff!important}.ji-home .ji-services .pill-link{color:#eaf6ff!important;border-color:#58baff!important}
 @media(max-width:760px){.ji-home .ji-services{border-radius:18px;margin-left:-8px;margin-right:-8px;padding:58px 16px!important}.ji-home .ji-services .service-row{grid-template-columns:34px minmax(0,1fr) 18px!important;gap:10px!important;min-height:0;padding:19px 12px!important;border-radius:13px;transform:none}.ji-home .ji-services .service-row h3{font-size:14px!important}.ji-home .ji-services .service-row p{font-size:12px!important;line-height:1.65!important}}
+
+
+/* Restore the layered project-card scroll interaction on phones */
+@media(max-width:760px){
+ .ji-home .ji-projects{overflow:visible!important}
+ .ji-home .ji-projects .project-stack{display:block!important;position:relative!important;padding-bottom:7vh!important}
+ .ji-home .ji-projects .project-stack .stack-card{position:sticky!important;top:76px!important;margin:0 0 12vh!important;will-change:transform;transform:none!important}
+ .ji-home .ji-projects .project-stack .stack-card:nth-child(1){top:76px!important;z-index:1}
+ .ji-home .ji-projects .project-stack .stack-card:nth-child(2){top:92px!important;z-index:2}
+ .ji-home .ji-projects .project-stack .stack-card:nth-child(3){top:108px!important;z-index:3;margin-bottom:0!important}
+}
